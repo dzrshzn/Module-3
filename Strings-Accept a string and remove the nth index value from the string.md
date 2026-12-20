@@ -15,6 +15,7 @@ To write a Python program that accepts a string and removes the character at a s
 8. Print the final result.
 
 ## 💻 Program
+~~~
 def remove(s):
     n = int(input("Enter the index: "))
     a = ""
@@ -25,10 +26,12 @@ def remove(s):
 
 s = input("Enter a string: ")
 print("Result:", remove(s))
-
+~~~
 ## Output
+~~~
 Enter a string: python
 Enter the index: 2
 Result: pyhon
+~~~
 ## Result
 The program successfully removes the character at the specified index from the given string.
